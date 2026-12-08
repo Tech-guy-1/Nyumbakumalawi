@@ -588,7 +588,7 @@
     border-radius: 20px;
     margin-bottom: 22px;
   }
-  .fhlp-eyebrow::before { content: '✓'; font-size: 11px; }
+  .fhlp-eyebrow::before { content: none; font-size: 11px; }
   .fhlp-hero h1 {
     font-size: 28px;
     font-weight: 800;
@@ -763,7 +763,7 @@
     font-size: 12px;
     color: var(--fh-muted);
   }
-  .fhlp-trust::before { content: '🔒'; font-size: 13px; }
+  .fhlp-trust::before { content: ''; font-size: 13px; }
 
   .fhlp-footer {
     background: var(--fh-navy);
@@ -1178,13 +1178,14 @@
   }
 
   </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
-<body>
+<body><svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="ic-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol><symbol id="ic-back" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol><symbol id="ic-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 012.89 7c0 5.45-4.44 9.88-9.89 9.88zM20.46 3.49A11.8 11.8 0 0012.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 005.68 1.45c6.56 0 11.9-5.34 11.9-11.89 0-3.18-1.24-6.17-3.48-8.42z"/></symbol><symbol id="ic-next" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol><symbol id="ic-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol><symbol id="ic-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol></svg>
 
   <!-- HEADER -->
   <header>
     <img src="assets/logo.png" alt="NyumbakuMalawi" class="header-logo"/>
-    <button class="hamburger" onclick="toggleNav()" aria-label="Menu">&#9776;</button>
+    <button class="hamburger" onclick="toggleNav()" aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="#ic-menu"/></svg></button>
   </header>
 
   <!-- NAV -->
@@ -1266,7 +1267,7 @@
          fhHeaderBack() decides where "back" goes depending on which
          internal screen (landing / payment / success) is active. -->
     <div class="page-hdr" style="background:#1a3a6b;">
-      <button onclick="fhHeaderBack()" aria-label="Back">&#8592;</button>
+      <button onclick="fhHeaderBack()" aria-label="Back"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button>
       <span id="fhHdrTitle">Find Me a House</span>
     </div>
 
@@ -1285,21 +1286,21 @@
   <div class="fhlp-card">
     <div class="fhlp-card-label">What happens next</div>
     <div class="fhlp-service-row">
-      <div class="fhlp-service-icon">🔍</div>
+      <div class="fhlp-service-icon"><svg class="ic" aria-hidden="true"><use href="#ic-search"/></svg></div>
       <div class="fhlp-service-text">
         <strong>We search on your behalf</strong>
         <span>Our agents tap into networks & listings you can't always reach on your own.</span>
       </div>
     </div>
     <div class="fhlp-service-row">
-      <div class="fhlp-service-icon">📞</div>
+      <div class="fhlp-service-icon"><svg class="ic" aria-hidden="true"><use href="#ic-phone"/></svg></div>
       <div class="fhlp-service-text">
         <strong>We screen &amp; shortlist</strong>
         <span>We call landlords, verify availability, and shortlist the best matches for you.</span>
       </div>
     </div>
     <div class="fhlp-service-row">
-      <div class="fhlp-service-icon">📍</div>
+      <div class="fhlp-service-icon"><svg class="ic" aria-hidden="true"><use href="#ic-pin"/></svg></div>
       <div class="fhlp-service-text">
         <strong>We share what we find</strong>
         <span>You receive a curated list of properties — ready for viewing or decision.</span>
@@ -1320,26 +1321,26 @@
     <div class="fhlp-what-included">
       <div class="fhlp-section-title">What's included in your search</div>
       <div class="fhlp-check-item">
-        <div class="fhlp-check-dot">✓</div>
+        <div class="fhlp-check-dot"><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg></div>
         <span>Full property search conducted by a real person on our team</span>
       </div>
       <div class="fhlp-check-item">
-        <div class="fhlp-check-dot">✓</div>
+        <div class="fhlp-check-dot"><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg></div>
         <span>Listings matched to your budget, location &amp; property type</span>
       </div>
       <div class="fhlp-check-item">
-        <div class="fhlp-check-dot">✓</div>
+        <div class="fhlp-check-dot"><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg></div>
         <span>Landlord contacts screened and verified before sharing</span>
       </div>
       <div class="fhlp-check-item">
-        <div class="fhlp-check-dot">✓</div>
+        <div class="fhlp-check-dot"><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg></div>
         <span>Results delivered directly via WhatsApp within 120 hours</span>
       </div>
     </div>
 
     <button class="fhbtn-pay" onclick="fhOpenPaymentScreen()">
       Continue to Payment
-      <span class="fhbtn-pay-arrow">→</span>
+      <span class="fhbtn-pay-arrow"><svg class="ic" aria-hidden="true"><use href="#ic-next"/></svg></span>
     </button>
 
     <div class="fhlp-trust">Secured by Paychangu · Airtel Money &amp; TNM Mpamba</div>
@@ -1368,7 +1369,7 @@
         <div class="fhps-amount-summary-label">Amount to pay</div>
         <div class="fhps-amount-summary-val">MK 5,000</div>
       </div>
-      <div class="fhps-amount-summary-badge">🔒 Secure</div>
+      <div class="fhps-amount-summary-badge"><svg class="ic" aria-hidden="true"><use href="#ic-lock"/></svg> Secure</div>
     </div>
 
     <!-- Network selector -->
@@ -1384,7 +1385,7 @@
           <div class="fhps-network-name">Airtel Money</div>
           <div class="fhps-network-sub">Numbers starting with 099, 098</div>
         </div>
-        <div class="fhps-network-check" id="fhPsCheckAirtel">✓</div>
+        <div class="fhps-network-check" id="fhPsCheckAirtel"><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg></div>
       </button>
 
       <!-- TNM Mpamba -->
@@ -1396,7 +1397,7 @@
           <div class="fhps-network-name">TNM Mpamba</div>
           <div class="fhps-network-sub">Numbers starting with 088, 089</div>
         </div>
-        <div class="fhps-network-check" id="fhPsCheckTnm">✓</div>
+        <div class="fhps-network-check" id="fhPsCheckTnm"><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg></div>
       </button>
 
     </div>
@@ -1431,7 +1432,7 @@
   <div id="fhPsStkOverlay">
     <div class="fhps-stk-sheet">
       <div class="fhps-stk-icon">
-        📲
+        <svg class="ic" aria-hidden="true"><use href="#ic-phone2"/></svg>
         <div class="fhps-stk-pulse"></div>
       </div>
       <div class="fhps-stk-title">Check Your Phone</div>
@@ -1459,7 +1460,7 @@
 
   <div class="fhss-body">
 
-    <div class="fhss-tick-wrap">✓</div>
+    <div class="fhss-tick-wrap"><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg></div>
     <div class="fhss-title">Payment Received!</div>
     <div class="fhss-sub">Thank you. Your service fee of <strong>MK 5,000</strong> has been received. Our team will begin your property search shortly.</div>
 
@@ -1483,13 +1484,13 @@
       </div>
       <div class="fhss-receipt-row">
         <span>Status</span>
-        <span style="color:#27ae60;">✓ Confirmed</span>
+        <span style="color:#27ae60;"><svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg> Confirmed</span>
       </div>
     </div>
 
     <!-- WhatsApp proof button -->
     <button class="fhss-wa-btn" id="fhSsWaBtn" onclick="fhSendWhatsAppProof()">
-      <span class="fhss-wa-icon">💬</span>
+      <span class="fhss-wa-icon"><svg class="ic wa" aria-hidden="true"><use href="#ic-wa"/></svg></span>
       Send Payment Proof on WhatsApp
     </button>
     <div class="fhss-wa-hint">Tap to open WhatsApp and send your payment confirmation to our team.</div>
@@ -1509,7 +1510,7 @@
   <!-- BROWSE ACCESS PAYWALL — shown when user clicks View Details without access -->
   <div id="browseAccessPage" class="page">
     <div class="page-hdr">
-      <button onclick="closePropPaywall ? closePropPaywall() : hidePage('browseAccess')">&#8592;</button>
+      <button onclick="closePropPaywall ? closePropPaywall() : hidePage('browseAccess')"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button>
       <span>Unlock Property Details</span>
     </div>
     <div class="page-body" style="padding:32px 20px;text-align:center;">
@@ -1582,7 +1583,7 @@
   <!-- BROWSE LISTINGS PAGE -->
   <div id="browsePage" class="page">
     <div class="page-hdr">
-      <button onclick="hidePage('browse')">&#8592;</button>
+      <button onclick="hidePage('browse')"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button>
       <span>Browse Listings</span>
     </div>
     <!-- Search bar -->
@@ -1601,7 +1602,7 @@
           onfocus="this.style.borderColor='#2ecc71'"
           onblur="this.style.borderColor='#e0e0e0'"
         />
-        <button id="searchClearBtn" onclick="clearSearch()" style="display:none;position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:#aaa;font-size:18px;line-height:1;padding:0;">&#10005;</button>
+        <button id="searchClearBtn" onclick="clearSearch()" style="display:none;position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:#aaa;font-size:18px;line-height:1;padding:0;"><svg class="ic" aria-hidden="true"><use href="#ic-x"/></svg></button>
       </div>
       <!-- Property type filter -->
       <div style="margin-top:10px;position:relative;">
@@ -1639,14 +1640,14 @@
   <!-- PROPERTY DETAIL FULLSCREEN PAGE -->
   <div id="propDetailPage">
     <div class="page-hdr" style="position:sticky;top:0;background:#2ecc71;padding:14px 20px;display:flex;align-items:center;gap:14px;z-index:10;">
-      <button onclick="closePropDetail()" style="background:none;border:none;color:#fff;font-size:22px;cursor:pointer;padding:0;width:auto;">&#8592;</button>
+      <button onclick="closePropDetail()" style="background:none;border:none;color:#fff;font-size:22px;cursor:pointer;padding:0;width:auto;"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button>
       <span id="propDetailTitle" style="color:#fff;font-weight:700;font-size:17px;">Property Details</span>
     </div>
     <!-- Carousel -->
     <div class="carousel-wrap" id="carouselWrap">
       <div class="carousel-track" id="carouselTrack"></div>
-      <button class="carousel-btn carousel-prev" id="carouselPrev" onclick="carouselMove(-1)">&#8592;</button>
-      <button class="carousel-btn carousel-next" id="carouselNext" onclick="carouselMove(1)">&#8594;</button>
+      <button class="carousel-btn carousel-prev" id="carouselPrev" onclick="carouselMove(-1)"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button>
+      <button class="carousel-btn carousel-next" id="carouselNext" onclick="carouselMove(1)"><svg class="ic" aria-hidden="true"><use href="#ic-next"/></svg></button>
       <div class="carousel-dots" id="carouselDots"></div>
     </div>
     <div class="prop-detail-content">
@@ -1671,7 +1672,7 @@
   <!-- BROWSE SERVICES PAGE -->
   <div id="browseServicesPage" class="page">
     <div class="page-hdr">
-      <button onclick="hidePage('browseServices')">&#8592;</button>
+      <button onclick="hidePage('browseServices')"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button>
       <span>Browse Services</span>
     </div>
     <div class="page-body" id="servicesBody"></div>
@@ -1680,7 +1681,7 @@
   <!-- SERVICE PROVIDERS FULLSCREEN PAGE -->
   <div id="serviceProvidersPage">
     <div class="page-hdr" style="position:sticky;top:0;background:#2ecc71;padding:14px 20px;display:flex;align-items:center;gap:14px;z-index:10;">
-      <button onclick="closeServiceProviders()" style="background:none;border:none;color:#fff;font-size:22px;cursor:pointer;padding:0;width:auto;">&#8592;</button>
+      <button onclick="closeServiceProviders()" style="background:none;border:none;color:#fff;font-size:22px;cursor:pointer;padding:0;width:auto;"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button>
       <span id="serviceProviderTitle" style="color:#fff;font-weight:700;font-size:17px;"></span>
     </div>
     <div style="padding:20px 20px 48px;max-width:640px;margin:0 auto;" id="serviceProvidersList"></div>
@@ -1688,7 +1689,7 @@
 
   <!-- TERMS PAGE -->
   <div id="termsPage" class="page">
-    <div class="page-hdr"><button onclick="hidePage('terms')">&#8592;</button><span>Terms and Conditions</span></div>
+    <div class="page-hdr"><button onclick="hidePage('terms')"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button><span>Terms and Conditions</span></div>
     <div class="page-body">
       <p style="font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">NyumbakuMalawi</p>
       <p class="page-date">LAST UPDATED: MAY 2026</p>
@@ -1714,7 +1715,7 @@
 
   <!-- PRIVACY PAGE -->
   <div id="privacyPage" class="page">
-    <div class="page-hdr"><button onclick="hidePage('privacy')">&#8592;</button><span>Privacy Policy</span></div>
+    <div class="page-hdr"><button onclick="hidePage('privacy')"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button><span>Privacy Policy</span></div>
     <div class="page-body">
       <p style="font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">NyumbakuMalawi</p>
       <p class="page-date">LAST UPDATED: MAY 2026</p>
@@ -1739,7 +1740,7 @@
 
   <!-- CONTACT PAGE -->
   <div id="contactPage" class="page">
-    <div class="page-hdr"><button onclick="hidePage('contact')">&#8592;</button><span>Contact Us</span></div>
+    <div class="page-hdr"><button onclick="hidePage('contact')"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button><span>Contact Us</span></div>
 
     <div style="max-width:640px;margin:0 auto;padding:28px 20px 60px;">
 
@@ -2037,12 +2038,12 @@
       <div class="captcha-card-title">Human Verification</div>
       <div class="captcha-card-sub">Type the characters shown below to continue</div>
       <div class="captcha-canvas-wrap"><canvas id="captchaCanvas" width="280" height="88"></canvas></div>
-      <div class="captcha-refresh-row"><button class="captcha-refresh-btn" onclick="generateCaptcha()">&#8635; Refresh</button></div>
+      <div class="captcha-refresh-row"><button class="captcha-refresh-btn" onclick="generateCaptcha()"><svg class="ic" aria-hidden="true"><use href="#ic-refresh"/></svg> Refresh</button></div>
       <input type="text" id="captchaUserInput" maxlength="5" placeholder="- - - - -"
         autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false"
         oninput="this.value=this.value.toUpperCase()"/>
       <p class="captcha-err" id="captchaErr"></p>
-      <button class="captcha-verify-btn" onclick="verifyCaptcha()">Verify &amp; Continue &#8594;</button>
+      <button class="captcha-verify-btn" onclick="verifyCaptcha()">Verify &amp; Continue <svg class="ic" aria-hidden="true"><use href="#ic-next"/></svg></button>
       <button class="captcha-cancel-btn" onclick="closeCaptcha()">Cancel</button>
     </div>
   </div>
@@ -2050,7 +2051,7 @@
   <!-- FORM FULLSCREEN -->
   <div id="formOverlay">
     <div class="form-overlay-hdr">
-      <button onclick="closeFormOverlay()">&#10005;</button>
+      <button onclick="closeFormOverlay()"><svg class="ic" aria-hidden="true"><use href="#ic-x"/></svg></button>
       <span>List Your Property</span>
     </div>
     <div class="form-overlay-body">
@@ -2125,7 +2126,7 @@
       </button>
 
       <button class="confirm-pay-btn" id="confirmPayBtn" onclick="showPostPay()">
-        &#10003; I've Completed Payment
+        <svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg> I've Completed Payment
       </button>
 
     </div><!-- /.form-overlay-body -->
@@ -4209,10 +4210,10 @@ function fhSendWhatsAppProof() {
   const msg = encodeURIComponent(
     `Hello NyumbakuMalawi Team,\n\n` +
     `I have successfully made the payment for the *Find Me a Property* service.\n\n` +
-    `📱 Phone: ${phone}\n` +
-    `🏦 Network: ${network}\n` +
-    `💰 Amount: MK 5,000\n` +
-    `📌 Service: Find Me a Property\n\n` +
+    `Phone: ${phone}\n` +
+    `Network: ${network}\n` +
+    `Amount: MK 5,000\n` +
+    `Service: Find Me a Property\n\n` +
     `Please begin my property search. Thank you!`
   );
   window.open('https://wa.me/' + FH_WHATSAPP_NUMBER + '?text=' + msg, '_blank');
@@ -4277,12 +4278,201 @@ function fhSendWhatsAppProof() {
 
   <!-- LIGHTBOX -->
   <div id="lightbox" onclick="closeLightbox()">
-    <button class="lightbox-close" onclick="closeLightbox()">&#10005;</button>
-    <button class="lightbox-prev" onclick="event.stopPropagation();lightboxMove(-1)">&#8592;</button>
+    <button class="lightbox-close" onclick="closeLightbox()"><svg class="ic" aria-hidden="true"><use href="#ic-x"/></svg></button>
+    <button class="lightbox-prev" onclick="event.stopPropagation();lightboxMove(-1)"><svg class="ic" aria-hidden="true"><use href="#ic-back"/></svg></button>
     <img id="lightboxImg" src="" alt="Property image" onclick="event.stopPropagation()"/>
-    <button class="lightbox-next" onclick="event.stopPropagation();lightboxMove(1)">&#8594;</button>
+    <button class="lightbox-next" onclick="event.stopPropagation();lightboxMove(1)"><svg class="ic" aria-hidden="true"><use href="#ic-next"/></svg></button>
     <span class="lightbox-counter" id="lightboxCounter"></span>
   </div>
 
+<style id="ux-refresh">
+/* ===== NyumbakuMalawi UX refresh (overrides only; brand colours unchanged) ===== */
+:root{--navy:#1a3a6b;--green:#2ecc71;--red:#e63327;--ink:#14213d;--mut:#64708a;--line:#e6ebf3;--bg:#f4f7fb;--sh:0 1px 2px rgba(20,33,61,.05),0 10px 28px rgba(26,58,107,.09)}
+html{-webkit-text-size-adjust:100%}
+body,button,input,select,textarea{font-family:'DM Sans','Segoe UI',system-ui,sans-serif}
+body{color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg,video{max-width:100%}
+:focus-visible{outline:3px solid rgba(46,204,113,.5);outline-offset:2px}
+.ic{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic.wa{fill:currentColor;stroke:none}
+/* header + nav */
+header{min-height:64px;padding:8px max(20px,calc((100% - 1120px)/2));box-shadow:0 1px 0 rgba(0,0,0,.05),0 8px 24px rgba(26,58,107,.14)}
+.header-logo{height:42px}
+.hamburger{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.2);display:grid;place-items:center;padding:0;transition:background .2s}
+.hamburger:hover{background:rgba(255,255,255,.32)}
+.hamburger .ic{width:24px;height:24px;stroke-width:2.2}
+#navMenu{top:74px;left:12px;right:12px;border:0;border-radius:16px;overflow:hidden;box-shadow:0 18px 50px rgba(20,33,61,.22)}
+#navMenu a{padding:16px 20px;font-size:15px;transition:background .15s}
+#navMenu a:hover{background:var(--bg)}
+@media(min-width:900px){
+.hamburger{display:none}
+#navMenu{display:flex!important;z-index:101;top:0;left:auto;right:max(20px,calc((100% - 1120px)/2));height:64px;width:auto;align-items:center;gap:4px;background:none;box-shadow:none;border-radius:0;overflow:visible}
+#navMenu a{border:0;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px}
+#navMenu a:hover{background:rgba(255,255,255,.2)}}
+/* buttons */
+.btn-green,.btn-white,.btn-blue,.cbtn-green,.cbtn-blue{border-radius:12px;transition:transform .15s,box-shadow .2s,background .2s}
+.btn-green{box-shadow:0 8px 22px rgba(46,204,113,.35)}
+.btn-green:hover,.btn-white:hover,.btn-blue:hover{transform:translateY(-2px)}
+.btn-white{box-shadow:0 8px 22px rgba(0,0,0,.14)}
+/* hero + landing sections */
+.hero{background:radial-gradient(900px 380px at 85% -10%,rgba(46,204,113,.22),transparent 60%),linear-gradient(160deg,#1a3a6b,#10264b);padding:clamp(48px,8vw,96px) max(20px,calc((100% - 1120px)/2)) clamp(44px,7vw,88px)}
+.hero h1{font-size:clamp(28px,5.2vw,54px);line-height:1.12;letter-spacing:-.02em;max-width:780px}
+.hero p{font-size:clamp(15px,2vw,19px);max-width:640px;margin-left:auto;margin-right:auto}
+.hero-buttons{max-width:420px}
+@media(min-width:600px){.hero-buttons{flex-direction:row;max-width:540px;justify-content:center}.hero-buttons button{width:auto;flex:1}}
+.why-hard,.simple{padding:clamp(40px,6vw,72px) max(20px,calc((100% - 1120px)/2))}
+.why-hard{background:var(--bg)}.simple{background:#fff}
+.section-heading h2{font-size:clamp(20px,3vw,28px);letter-spacing:-.01em;color:var(--navy)}
+.bullet-list span,.check-list li span{font-size:15.5px;color:#2b3550}
+@media(min-width:768px){.bullet-list,.check-list{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}}
+.services-cta{padding:clamp(44px,6vw,72px) max(20px,calc((100% - 1120px)/2))}
+.services-cta h2{font-size:clamp(21px,3vw,30px)}
+footer{padding:48px max(20px,calc((100% - 1120px)/2)) 28px}
+.trust-badge-card,.faq-item,.provider-card,.service-category-btn{border-radius:16px;box-shadow:var(--sh);transition:transform .2s,box-shadow .2s}
+.trust-badge-card:hover,.service-category-btn:hover{transform:translateY(-2px)}
+/* app pages: remove the 380px floating card, use the full width sensibly */
+.page-hdr{padding:12px max(20px,calc((100% - 1120px)/2))}
+.page-hdr button{display:grid;place-items:center;border-radius:12px}
+.page-body{max-width:1120px;margin:0 auto;border-radius:0;box-shadow:none;padding:28px 20px 64px;background:transparent}
+#browseAccessPage.paywall-overlay .page-body{border-radius:20px;max-width:420px;margin:28px auto 40px;box-shadow:0 24px 64px rgba(20,33,61,.35);padding:30px 22px 26px;background:#fff}
+#termsPage .page-body,#privacyPage .page-body,#contactPage .page-body{max-width:780px}
+.prop-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:600px){.prop-grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}}
+.prop-card{border-radius:16px;overflow:hidden;box-shadow:var(--sh);transition:transform .2s,box-shadow .2s}
+.prop-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,58,107,.16)}
+.carousel-wrap,.prop-detail-content{max-width:820px;margin-left:auto;margin-right:auto}
+.carousel-wrap{border-radius:0 0 18px 18px;overflow:hidden}
+#servicesBody,#serviceProvidersList{max-width:760px;margin-left:auto;margin-right:auto}
+.form-overlay-body{max-width:640px}
+.prop-call-btn,.prop-wa-btn,.provider-call,.provider-wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;font-weight:700;transition:transform .15s,background .2s}
+.prop-wa-btn,.provider-wa{background:#1faa59;color:#fff}
+.prop-wa-btn:hover,.provider-wa:hover{background:#198f4a;transform:translateY(-1px)}
+/* find-me-a-house + payment screens */
+.fhlp-header,.fhps-header,.ps-hdr{padding-left:max(20px,calc((100% - 720px)/2));padding-right:max(20px,calc((100% - 720px)/2))}
+.fhlp-body{max-width:720px;margin:0 auto;width:100%}
+.fhps-body{max-width:560px;margin:0 auto;width:100%}
+.fhlp-hero{padding:clamp(32px,6vw,64px) 20px clamp(44px,7vw,72px)}
+.ps-network-card,.fhps-network-card{border-radius:14px;transition:border-color .2s,box-shadow .2s,transform .15s}
+.ps-network-card:hover,.fhps-network-card:hover{transform:translateY(-1px);box-shadow:var(--sh)}
+#fhSuccessScreen,#fhPaymentScreen,#fhLandingPage{min-height:100vh;min-height:100dvh}
+.fhss-body{max-width:560px;margin:0 auto;width:100%;padding:48px 20px}
+.fhss-tick-wrap{width:88px;height:88px;color:#fff;background:linear-gradient(145deg,#2ecc71,#1fa85a);box-shadow:0 14px 32px rgba(46,204,113,.35),0 0 0 10px rgba(46,204,113,.12)}
+.fhss-tick-wrap .ic{width:44px;height:44px;stroke-width:3}
+.fhss-title{font-size:clamp(26px,4vw,32px);letter-spacing:-.01em}
+.fhss-receipt-card{width:100%;border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh)}
+.fhss-receipt-row span:last-child{display:inline-flex;align-items:center;gap:6px}
+.fhss-wa-btn{max-width:420px;background:#1faa59;border-radius:14px;padding:15px 22px;font-size:15.5px;font-weight:700;gap:12px;box-shadow:0 10px 24px rgba(31,170,89,.28);transition:transform .15s,background .2s}
+.fhss-wa-btn:hover{background:#198f4a;transform:translateY(-1px)}
+.fhss-wa-icon{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.18);font-size:0}
+.fhss-wa-icon .ic{width:21px;height:21px}
+.fhss-wa-hint{max-width:420px;line-height:1.5}
+</style>
+<style id="ux-pass2">
+/* ===== UX pass 2: type scale, spacing, button states, icon sizing, micro-interactions ===== */
+:root{--g:#1f9d55;--g-h:#1a8a4a;--g-a:#157a41;--navy-h:#15305a;--navy-a:#102647;--ln:#d3dbe8;
+--lock:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='11' width='18' height='11' rx='2'/%3E%3Cpath d='M7 11V7a5 5 0 0110 0v4'/%3E%3C/svg%3E")}
+body{font-size:16px;line-height:1.55}
+h1,h2,h3{text-wrap:balance;line-height:1.2}p,li{text-wrap:pretty}
+.ic{width:1.1em;height:1.1em}
+/* ---- buttons: base ---- */
+:is(.btn-green,.fhbtn-pay,.fhps-initiate-btn,.ps-submit-btn,.pay-btn,.confirm-pay-btn,.captcha-verify-btn,.btg-continue,.cbtn-green,.fhss-wa-btn,.prop-wa-btn,.provider-wa,.btn-blue,.cbtn-blue,.prop-call-btn,.provider-call,.btn-white,.btg-cancel,.captcha-cancel-btn,.fhps-stk-cancel,.pp-home-btn,.prop-card-view-btn,.captcha-refresh-btn){
+min-height:48px;padding:0 22px;border:1.5px solid transparent;border-radius:12px;font-size:15px;font-weight:600;letter-spacing:.01em;line-height:1.2;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background-color .18s,border-color .18s,box-shadow .18s,transform .12s}
+:is(.fhbtn-pay,.fhps-initiate-btn,.ps-submit-btn,.pay-btn,.confirm-pay-btn){min-height:52px;font-size:16px}
+:is(.btn-green,.fhbtn-pay,.fhps-initiate-btn,.ps-submit-btn,.pay-btn,.confirm-pay-btn,.captcha-verify-btn,.btg-continue,.cbtn-green,.fhss-wa-btn,.prop-wa-btn,.provider-wa){background:var(--g);color:#fff;box-shadow:0 1px 2px rgba(21,122,65,.3),0 6px 16px rgba(31,157,85,.22)}
+:is(.btn-blue,.cbtn-blue,.prop-call-btn,.provider-call){background:var(--navy);color:#fff;box-shadow:0 1px 2px rgba(16,38,71,.3),0 6px 16px rgba(26,58,107,.2)}
+:is(.btg-cancel,.captcha-cancel-btn,.fhps-stk-cancel,.pp-home-btn,.prop-card-view-btn,.captcha-refresh-btn){background:#fff;color:var(--navy);border-color:var(--ln);box-shadow:none}
+.btn-white{background:#fff;color:var(--navy);border-color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.prop-card-view-btn{min-height:40px;font-size:14px;padding:0 14px}
+/* hover (pointer devices only) */
+@media(hover:hover){
+:is(.btn-green,.fhbtn-pay,.fhps-initiate-btn,.ps-submit-btn,.pay-btn,.confirm-pay-btn,.captcha-verify-btn,.btg-continue,.cbtn-green,.fhss-wa-btn,.prop-wa-btn,.provider-wa):hover:not(:disabled){background:var(--g-h);transform:translateY(-1px);box-shadow:0 2px 4px rgba(21,122,65,.3),0 10px 22px rgba(31,157,85,.3)}
+:is(.btn-blue,.cbtn-blue,.prop-call-btn,.provider-call):hover:not(:disabled){background:var(--navy-h);transform:translateY(-1px);box-shadow:0 10px 22px rgba(26,58,107,.3)}
+:is(.btg-cancel,.captcha-cancel-btn,.fhps-stk-cancel,.pp-home-btn,.prop-card-view-btn,.captcha-refresh-btn):hover:not(:disabled){border-color:var(--navy);background:var(--bg)}
+.btn-white:hover{background:#eef3fa;transform:translateY(-1px)}}
+/* pressed */
+:is(.btn-green,.fhbtn-pay,.fhps-initiate-btn,.ps-submit-btn,.pay-btn,.confirm-pay-btn,.captcha-verify-btn,.btg-continue,.cbtn-green,.fhss-wa-btn,.prop-wa-btn,.provider-wa):active:not(:disabled){background:var(--g-a);transform:scale(.98);box-shadow:0 1px 2px rgba(21,122,65,.3)}
+:is(.btn-blue,.cbtn-blue,.prop-call-btn,.provider-call):active:not(:disabled){background:var(--navy-a);transform:scale(.98);box-shadow:none}
+:is(.btg-cancel,.captcha-cancel-btn,.fhps-stk-cancel,.pp-home-btn,.prop-card-view-btn,.captcha-refresh-btn,.btn-white):active:not(:disabled){background:#e6ecf5;transform:scale(.98)}
+/* disabled */
+:is(.btn-green,.fhbtn-pay,.fhps-initiate-btn,.ps-submit-btn,.pay-btn,.confirm-pay-btn,.captcha-verify-btn,.btg-continue,.cbtn-green,.fhss-wa-btn,.prop-wa-btn,.provider-wa,.btn-blue,.cbtn-blue,.prop-call-btn,.provider-call):disabled{background:#d9dfea;color:#8b95a8;box-shadow:none;transform:none;cursor:not-allowed}
+/* loading: spinner shown inside a disabled button keeps its colour */
+:is(.fhps-initiate-btn,.ps-submit-btn,.pay-btn,.confirm-pay-btn,.captcha-verify-btn,.fhbtn-pay,.btg-continue):is(:disabled,.is-loading):has(.fhspinner,.spinner,.spin-icon),.is-loading{background:var(--g);color:#fff;cursor:progress;box-shadow:none}
+button .fhspinner,button .spinner,button .spin-icon{width:18px;height:18px;flex:none;border:2.5px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:uxspin .7s linear infinite}
+/* icons: reasonable sizes */
+:is(.btn-green,.btn-blue,.btn-white,.fhbtn-pay,.pay-btn,.prop-call-btn,.provider-call,.prop-wa-btn,.provider-wa,.cbtn-green,.cbtn-blue) .ic{width:18px;height:18px}
+.fhbtn-pay-arrow{display:inline-flex;transition:transform .18s}.fhbtn-pay:hover .fhbtn-pay-arrow{transform:translateX(3px)}
+.fhlp-service-icon{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:12px;background:rgba(26,58,107,.08);color:var(--navy)}
+.fhlp-service-icon .ic{width:22px;height:22px}
+.fhlp-check-item{align-items:center;gap:12px}
+.fhlp-check-dot{display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;background:rgba(46,204,113,.16);color:var(--g)}
+.fhlp-check-dot .ic,.fhps-network-check .ic,.ps-network-check .ic{width:12px;height:12px;stroke-width:3}
+.fhps-amount-summary-badge{display:inline-flex;align-items:center;gap:6px}.fhps-amount-summary-badge .ic{width:14px;height:14px}
+.fhps-stk-icon .ic{width:30px;height:30px}
+.fhlp-eyebrow::before{content:none}
+.fhlp-trust::before{content:'';display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;background:currentColor;-webkit-mask:var(--lock) center/contain no-repeat;mask:var(--lock) center/contain no-repeat}
+:is(.ps-back-btn,.fhps-back-btn,.page-hdr button,.lightbox-close,.carousel-btn,.lightbox-prev,.lightbox-next) .ic{width:20px;height:20px}
+.carousel-btn,.lightbox-close,.lightbox-prev,.lightbox-next{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(20,33,61,.55);color:#fff;border:0;backdrop-filter:blur(4px);transition:background .18s,transform .12s}
+.carousel-btn:hover,.lightbox-close:hover{background:rgba(20,33,61,.8)}.carousel-btn:active{transform:scale(.94)}
+/* ---- hierarchy: cards, lists, fields ---- */
+@media(min-width:768px){.bullet-list li,.check-list li{padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:14px}}
+.why-hard .bullet-list li,.simple .check-list li{align-items:center}
+.fhlp-service-row{display:flex;align-items:center;gap:14px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.fhlp-service-text{font-size:15px;line-height:1.45;color:#2b3550}
+.fhlp-section-title,.ps-section-label,.fhps-section-label{font-size:12px;letter-spacing:.08em;margin-bottom:14px}
+.prop-card-body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px}
+.prop-card-type{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--g)}
+.prop-card-price{font-size:18px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.prop-card-loc,.prop-card-date{font-size:13px;color:var(--mut)}
+.prop-detail-price{font-size:clamp(24px,4vw,32px);font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.prop-detail-loc{font-size:15px;color:var(--mut)}.prop-detail-desc{font-size:15.5px;line-height:1.7;color:#2b3550}
+.prop-detail-type-badge{display:inline-flex;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px}
+.prop-contact-btns,.provider-btns,.btg-btns{display:flex;flex-direction:column;gap:12px}
+@media(min-width:600px){.prop-contact-btns,.provider-btns{flex-direction:row}.prop-contact-btns>*,.provider-btns>*{flex:1}}
+.provider-card{padding:20px;margin-bottom:16px}.provider-name{font-size:16px}.provider-desc{font-size:14px;color:var(--mut);line-height:1.6;margin-bottom:14px}
+.btg-card{padding:28px 24px}.btg-card h2{font-size:20px;letter-spacing:-.01em}
+.field{gap:8px;margin-bottom:20px}.field label{font-size:14px;font-weight:600;color:var(--ink)}
+input:not([type=checkbox]):not([type=radio]):not([type=file]):not(.ps-phone-input):not(.fhps-phone-input),select,textarea{font-size:16px;min-height:48px;padding:12px 14px;border:1.5px solid var(--ln);border-radius:12px;background:#fff;transition:border-color .15s,box-shadow .15s}
+:is(input,select,textarea):focus,.ps-phone-wrap:focus-within,.fhps-phone-wrap:focus-within{outline:0;border-color:var(--navy);box-shadow:0 0 0 4px rgba(46,204,113,.22)}
+:is(input,select,textarea):disabled{background:var(--bg);color:#8b95a8;cursor:not-allowed}
+.ps-network-card,.fhps-network-card{min-height:72px;padding:14px 16px}
+.faq-btn{padding:18px;font-size:15.5px;font-weight:600;transition:background .15s}.faq-btn:hover{background:var(--bg)}
+.faq-chevron{transition:transform .22s}.faq-item.open .faq-chevron{transform:rotate(180deg)}
+/* ---- micro-interactions ---- */
+@keyframes uxspin{to{transform:rotate(360deg)}}
+@keyframes uxrise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes uxpop{0%{transform:scale(.4);opacity:0}100%{transform:scale(1);opacity:1}}
+.page,#fhPaymentScreen.fhps-open,#fhSuccessScreen.fhss-open{animation:uxrise .26s ease-out both}
+.fhss-open .fhss-tick-wrap{animation:uxpop .45s cubic-bezier(.3,1.5,.5,1) both}
+.fhps-selected .fhps-network-check,.ps-selected .ps-network-check{animation:uxpop .25s cubic-bezier(.3,1.5,.5,1)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+<script id="ux-icons">
+(function(){
+var P={lock:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/>',
+search:'<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+phone:'<path d="M22 16.9v3a2 2 0 01-2.2 2A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/>',
+pin:'<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1116 0z"/><circle cx="12" cy="10" r="3"/>',
+phone2:'<rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 18h.01"/>',
+bank:'<path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l9 5H3z"/>',
+wallet:'<path d="M19 7V5a2 2 0 00-2-2H5a2 2 0 000 4h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V5"/><path d="M16 14h.01"/>',
+check:'<path d="M20 6L9 17l-5-5"/>',back:'<path d="M19 12H5M12 19l-7-7 7-7"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',next:'<path d="M5 12h14M12 5l7 7-7 7"/>',x:'<path d="M18 6L6 18M6 6l12 12"/>',refresh:'<path d="M21 12a9 9 0 11-3-6.7L21 8"/><path d="M21 3v5h-5"/>',
+wa:'<path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 012.89 7c0 5.45-4.44 9.88-9.89 9.88zM20.46 3.49A11.8 11.8 0 0012.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 005.68 1.45c6.56 0 11.9-5.34 11.9-11.89 0-3.18-1.24-6.17-3.48-8.42z"/>'};
+var M={'🔒':'lock','🔍':'search','📞':'phone','📍':'pin','📌':'pin','📲':'phone2','📱':'phone2','💬':'wa','🏦':'bank','💰':'wallet','✓':'check','←':'back','☰':'menu','→':'next','✕':'x','↻':'refresh'};
+var T=/(?:🔒|🔍|📞|📍|📌|📲|📱|💬|🏦|💰|✓|←|☰|→|✕|↻)\uFE0F?/,G=new RegExp(T.source,'g'),S=/^(SCRIPT|STYLE|TEXTAREA|OPTION|TITLE|NOSCRIPT)$/;
+var sp='<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">';
+for(var k in P)sp+='<symbol id="ic-'+k+'" viewBox="0 0 24 24">'+P[k]+'</symbol>';
+if(!document.getElementById('ic-lock'))document.body.insertAdjacentHTML('afterbegin',sp+'</svg>');
+function ic(n){return '<svg class="ic'+(n==='wa'?' wa':'')+'" aria-hidden="true"><use href="#ic-'+n+'"/></svg>'}
+function run(){
+ var w=document.createTreeWalker(document.body,4),n,L=[];
+ while(n=w.nextNode()){if(!S.test(n.parentNode.nodeName)&&T.test(n.nodeValue))L.push(n)}
+ L.forEach(function(n){var h=n.nodeValue.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(G,function(m){return ic(M[m.replace('\uFE0F','')])}),t=document.createElement('span');
+  t.innerHTML=h;var f=document.createDocumentFragment();while(t.firstChild)f.appendChild(t.firstChild);n.parentNode.replaceChild(f,n)});
+ [['.prop-wa-btn,.provider-wa','wa'],['.prop-call-btn,.provider-call','phone']].forEach(function(p){
+  document.querySelectorAll(p[0]).forEach(function(b){if(!b.querySelector('.ic'))b.insertAdjacentHTML('afterbegin',ic(p[1]))})})}
+var q=0;function sch(){if(!q)q=requestAnimationFrame(function(){q=0;run()})}
+run();new MutationObserver(sch).observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+</script>
 </body>
 </html>
