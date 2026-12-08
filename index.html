@@ -3917,7 +3917,7 @@
         // since the visitor arrived via a direct/shared link.
         window.history.replaceState({ nmRoute: routeKey }, '', NM_ROUTES[routeKey]);
         showPage(routeKey);
-      } else if(path === '/find-a-house'){
+      } else if(path.indexOf('/find-a-house') === 0 || /^#\/?find-a-house$/i.test(window.location.hash)){
         // Find Me a House always requires the terms gate first, even when
         // arriving via a direct/shared link — so open the gate, not the
         // page itself, and land the base history entry on its own gate URL.
