@@ -1,8 +1,7 @@
 {
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/find-a-house", "destination": "/find-a-house.html" },
+    { "source": "/find-a-house/", "destination": "/find-a-house.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
