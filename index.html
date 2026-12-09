@@ -4483,6 +4483,21 @@ input:not([type=checkbox]):not([type=radio]):not([type=file]):not(.ps-phone-inpu
 .testi-av{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-size:14px;font-weight:700}
 @keyframes uxmarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.testi-view{overflow-x:auto}.testi-track{animation:none!important}.testi-set[aria-hidden]{display:none}}
+/* find-me-a-house landing: layout (id-level fixes, because #findHousePage resets margins/padding on p and button) */
+#findHousePage .fhlp-hero{padding:clamp(40px,7vw,88px) 20px clamp(88px,10vw,128px)}
+#findHousePage .fhlp-hero h1{margin:0 auto 16px;max-width:780px;font-size:clamp(26px,4.6vw,48px);line-height:1.15;letter-spacing:-.02em}
+#findHousePage .fhlp-hero .fhlp-lead{margin:0 auto 10px;max-width:560px;font-size:clamp(17px,2.2vw,21px)}
+#findHousePage .fhlp-hero .fhlp-sub{margin:0 auto;max-width:520px;font-size:clamp(14.5px,1.7vw,16.5px)}
+#findHousePage .fhlp-card{width:calc(100% - 40px);max-width:720px;margin:-48px auto 0;padding:24px}
+#findHousePage .fhlp-service-row:last-child{margin-bottom:0}
+#findHousePage .fhlp-body{width:100%;max-width:720px;margin:0 auto;padding:28px 20px 44px}
+#findHousePage :is(.fhbtn-pay,.fhps-initiate-btn,.fhps-stk-cancel,.fhss-wa-btn,.pp-home-btn){padding:0 22px}
+#findHousePage .fhbtn-pay{width:100%}
+@media(min-width:1000px){
+#fhLandingPage{display:grid;grid-template-columns:1fr minmax(0,500px) minmax(0,500px) 1fr;grid-template-rows:auto 1fr auto;column-gap:32px;align-content:start}
+#findHousePage .fhlp-hero,#findHousePage .fhlp-footer{grid-column:1/-1}
+#findHousePage .fhlp-card{grid-column:2;grid-row:2;width:auto;max-width:none;margin:-48px 0 48px;align-self:start}
+#findHousePage .fhlp-body{grid-column:3;grid-row:2;width:auto;max-width:none;margin:-48px 0 48px;padding:24px;background:#fff;border-radius:var(--fh-radius);box-shadow:var(--fh-shadow);align-self:start;position:relative;z-index:2}}
 </style>
 <script id="ux-icons">
 (function(){
