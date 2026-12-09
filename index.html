@@ -1437,7 +1437,7 @@
     <!-- Phone input -->
     <div class="fhps-section-label">Your Mobile Money Number</div>
     <div class="fhps-phone-wrap">
-      <div class="fhps-phone-flag">🇲🇼 +265</div>
+      <div class="fhps-phone-flag"><svg class="flag" viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="6.67" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#ce1126"/><rect y="13.33" width="30" height="6.67" fill="#339e35"/><path d="M10.5 6.67a4.5 4.5 0 019 0z" fill="#ce1126"/></svg> +265</div>
       <input
         id="fhPsPhoneInput"
         class="fhps-phone-input"
@@ -2217,7 +2217,7 @@
       <div class="ps-section-label" style="margin-top:24px;">Mobile Money Number</div>
 
       <div class="ps-phone-wrap">
-        <div class="ps-phone-flag">🇲🇼</div>
+        <div class="ps-phone-flag"><svg class="flag" viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="6.67" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#ce1126"/><rect y="13.33" width="30" height="6.67" fill="#339e35"/><path d="M10.5 6.67a4.5 4.5 0 019 0z" fill="#ce1126"/></svg></div>
         <input
           type="tel"
           inputmode="numeric"
@@ -4494,10 +4494,22 @@ input:not([type=checkbox]):not([type=radio]):not([type=file]):not(.ps-phone-inpu
 #findHousePage :is(.fhbtn-pay,.fhps-initiate-btn,.fhps-stk-cancel,.fhss-wa-btn,.pp-home-btn){padding:0 22px}
 #findHousePage .fhbtn-pay{width:100%}
 @media(min-width:1000px){
-#fhLandingPage{display:grid;grid-template-columns:1fr minmax(0,500px) minmax(0,500px) 1fr;grid-template-rows:auto 1fr auto;column-gap:32px;align-content:start}
-#findHousePage .fhlp-hero,#findHousePage .fhlp-footer{grid-column:1/-1}
-#findHousePage .fhlp-card{grid-column:2;grid-row:2;width:auto;max-width:none;margin:-48px 0 48px;align-self:start}
-#findHousePage .fhlp-body{grid-column:3;grid-row:2;width:auto;max-width:none;margin:-48px 0 48px;padding:24px;background:#fff;border-radius:var(--fh-radius);box-shadow:var(--fh-shadow);align-self:start;position:relative;z-index:2}}
+#fhLandingPage{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;align-content:flex-start;column-gap:32px}
+#findHousePage .fhlp-hero,#findHousePage .fhlp-footer{flex:0 0 100%}
+#findHousePage .fhlp-card,#findHousePage .fhlp-body{flex:0 1 500px;width:auto;max-width:500px;margin:-48px 0 48px;align-self:flex-start;position:relative;z-index:2}
+#findHousePage .fhlp-body{padding:24px;background:#fff;border-radius:var(--fh-radius);box-shadow:var(--fh-shadow)}}
+/* secure payment screen: centred, fits the viewport, no visible scrollbar */
+#findHousePage:has(#fhPaymentScreen.fhps-open){display:flex!important;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+#findHousePage:has(#fhPaymentScreen.fhps-open) .page-hdr{flex:none}
+#findHousePage #fhPaymentScreen.fhps-open{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none}
+#fhPaymentScreen::-webkit-scrollbar,#paymentStep::-webkit-scrollbar{display:none}
+#paymentStep{scrollbar-width:none}
+#findHousePage #fhPaymentScreen .fhps-body{flex:none;margin:auto;padding:16px 20px}
+@media(max-height:760px){#findHousePage #fhPaymentScreen .fhps-body{padding:10px 20px}.fhps-network-card{min-height:60px;padding:10px 14px}.fhps-amount-summary{padding:16px 18px}.fhps-section-label{margin-bottom:10px}}
+.page-hdr button{width:40px;height:40px;padding:0}
+.page-hdr button:focus-visible{outline:2px solid rgba(255,255,255,.75);outline-offset:2px;border-radius:10px}
+.fhps-phone-flag,.ps-phone-flag{display:inline-flex;align-items:center;gap:6px}
+.flag{flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.1)}
 </style>
 <script id="ux-icons">
 (function(){
