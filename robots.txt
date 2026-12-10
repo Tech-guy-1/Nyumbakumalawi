@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nyumbakumalawi.forum/sitemap.xml
+Sitemap: https://www.nyumbakumalawi.forum/sitemap.xml

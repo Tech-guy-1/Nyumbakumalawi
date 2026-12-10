@@ -56,18 +56,5 @@
       "source": "/(.*)",
       "destination": "/index.html"
     }
-  ],
-  "redirects": [
-    {
-      "source": "/((?!google903792a1aa712c7d\\.html).*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.nyumbakumalawi.forum"
-        }
-      ],
-      "destination": "https://nyumbakumalawi.forum/$1",
-      "permanent": true
-    }
   ]
 }
