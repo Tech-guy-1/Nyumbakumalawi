@@ -59,7 +59,7 @@
   ],
   "redirects": [
     {
-      "source": "/(.*)",
+      "source": "/((?!google903792a1aa712c7d\\.html).*)",
       "has": [
         {
           "type": "host",
