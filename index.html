@@ -1285,7 +1285,6 @@
     <footer>
       <img src="/assets/logo.png" alt="NyumbakuMalawi" class="footer-logo" loading="lazy" decoding="async"/>
       <div class="footer-links">
-  <a href="/find-a-house" onclick="goFindHouse();return false;">Find Me a House</a>
         <a href="/terms-and-conditions" onclick="showPage('terms');return false;">Terms and Conditions</a>
         <a href="/how-it-works" onclick="showPage('howItWorks');return false;">How It Works &amp; Fees</a>
   <a href="/refund-policy" onclick="showPage('refundPolicy');return false;">Refund Policy</a>
@@ -1802,26 +1801,26 @@
     <p class="page-date">LAST UPDATED: DECEMBER 2026</p>
     <div class="pg-note"><strong>In short:</strong>
       <ul class="pg-list">
-        <li>The fee is MWK 15,000, paid once.</li>
+        <li>The fee is paid once, before your search begins.</li>
         <li>If we cannot find a suitable property within 10 consecutive days, you can ask for a <strong>partial</strong> refund.</li>
-        <li>The refund is <strong>never the full amount</strong>. It is up to 60% (MWK 9,000), and depends on the work our agents have already done.</li>
+        <li>The refund is <strong>never the full amount</strong>. It is up to 60% of the fee, and depends on the work our agents have already done.</li>
       </ul></div>
     <div class="page-sections">
       <div><h3>1. When this policy applies</h3><p>This policy applies if we are unable to find a suitable property matching your agreed requirements within 10 consecutive days. The 10 days start on the day we confirm your requirements with you on WhatsApp.</p></div>
       <div><h3>2. Why the refund is partial</h3><p>Our agents start work as soon as your search begins. They contact owners, verify availability and prepare options, and that work has a cost whether or not a property is found. Payment processing and administration also cost money. For this reason we keep part of the fee, and we refund the rest.</p></div>
-      <div><h3>3. How much you get back</h3><p>The refund depends on how far your search had progressed. The maximum is 60% of the fee (MWK 9,000). At least 40% (MWK 6,000) is never refunded.</p>
+      <div><h3>3. How much you get back</h3><p>The refund depends on how far your search had progressed. The most you can get back is 60% of the fee. At least 40% is never refunded.</p>
         <table class="refund-table">
           <thead><tr><th>Work our agents completed</th><th>Refund</th></tr></thead>
           <tbody>
-            <tr><td>Requirements confirmed, but the search had not started</td><td>60%<br/>MWK 9,000</td></tr>
-            <tr><td>Search started and owners or agents contacted</td><td>45%<br/>MWK 6,750</td></tr>
-            <tr><td>Availability of properties verified</td><td>30%<br/>MWK 4,500</td></tr>
-            <tr><td>Options prepared and shared, but none matched your agreed requirements</td><td>15%<br/>MWK 2,250</td></tr>
+            <tr><td>Requirements confirmed, but the search had not started</td><td>Up to 60%</td></tr>
+            <tr><td>Search started and owners or agents contacted</td><td>Up to 45%</td></tr>
+            <tr><td>Availability of properties verified</td><td>Up to 30%</td></tr>
+            <tr><td>Options prepared and shared, but none matched your agreed requirements</td><td>Up to 15%</td></tr>
           </tbody>
         </table></div>
       <div><h3>4. Examples</h3>
-        <div class="pg-note"><strong>Example 1.</strong> Our agents contacted owners but could not confirm any available property in 10 days. You receive 45%, which is MWK 6,750.</div>
-        <div class="pg-note"><strong>Example 2.</strong> Our agents verified several properties and shared two options. Neither matched what you agreed with us. You receive 15%, which is MWK 2,250.</div></div>
+        <div class="pg-note"><strong>Example 1.</strong> Our agents contacted owners but could not confirm any available property in 10 days. You receive up to 45% of the fee.</div>
+        <div class="pg-note"><strong>Example 2.</strong> Our agents verified several properties and shared two options. Neither matched what you agreed with us. You receive up to 15% of the fee.</div></div>
       <div><h3>5. When no refund is given</h3>
         <ul class="pg-list">
           <li>We shared suitable options that match your agreed requirements, even if you decide not to take them.</li>
@@ -4687,6 +4686,7 @@ render();setInterval(render,60000);
 <script id="nm-seo">(function(){var D='https://www.nyumbakumalawi.forum',T={'/':'NyumbakuMalawi | Houses for Rent & Property in Malawi','/find-a-house':'Find Me a House | NyumbakuMalawi','/terms-and-conditions':'Terms and Conditions | NyumbakuMalawi','/privacy-policy':'Privacy Policy | NyumbakuMalawi','/contact-us':'Contact Us | NyumbakuMalawi','/how-it-works':'How It Works & Fees | NyumbakuMalawi','/refund-policy':'Refund Policy | NyumbakuMalawi'};
 function seo(){var p=location.pathname.replace(/\/$/,'')||'/';if(p.indexOf('/find-a-house')===0)p='/find-a-house';var k=T[p]?p:'/',c=document.querySelector('link[rel=canonical]');if(c)c.href=D+k;document.title=T[k]}
 seo();addEventListener('popstate',seo);var a=history.pushState,b=history.replaceState;history.pushState=function(){a.apply(this,arguments);seo()};history.replaceState=function(){b.apply(this,arguments);seo()}})();</script>
+<script id="nm-navclose">document.addEventListener('click',function(e){var m=document.getElementById('navMenu');if(m&&m.classList.contains('open')&&!m.contains(e.target)&&!e.target.closest('.hamburger'))m.classList.remove('open')});document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.getElementById('navMenu');if(m)m.classList.remove('open')}});</script>
 <script id="ux-icons">
 (function(){
 var P={lock:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/>',
